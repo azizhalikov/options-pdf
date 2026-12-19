@@ -7,3 +7,7 @@ Instagram reels uchun bepul PDF qo'llanmalar (ManyChat orqali direct'ga yuborila
 - iv-crush.pdf: IV crush qo'llanmasi (kalit so'z IV)
 - vaqt-qiymati.pdf: Vaqt qiymati / teta qo'llanmasi (kalit so'z VAQT)
 - kurs/: 1–9-dars PDF konspektlari + kurs/index.html sahifasi (kalit so'z KURS)
+- strike-tanlash.pdf: Strike tanlash (ITM/ATM/OTM) qo'llanmasi (kalit so'z STRIKE)
+- breakeven.pdf: Breakeven qo'llanmasi (kalit so'z BREAKEVEN)
+- covered-call.pdf: Covered call qo'llanmasi (kalit so'z DAROMAD)
+- delta.pdf: Delta qo'llanmasi (kalit so'z DELTA)
