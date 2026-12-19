@@ -11,3 +11,7 @@ Instagram reels uchun bepul PDF qo'llanmalar (ManyChat orqali direct'ga yuborila
 - breakeven.pdf: Breakeven qo'llanmasi (kalit so'z BREAKEVEN)
 - covered-call.pdf: Covered call qo'llanmasi (kalit so'z DAROMAD)
 - delta.pdf: Delta qo'llanmasi (kalit so'z DELTA)
+- put-sotish.pdf: Put sotish qo'llanmasi (kalit so'z SOTISH)
+- himoya-put.pdf: Himoya puti qo'llanmasi (kalit so'z HIMOYA)
+- option-zanjiri.pdf: Option zanjiri qo'llanmasi (kalit so'z ZANJIR)
+- expiratsiya-ijro.pdf: Expiratsiya va ijro qo'llanmasi (kalit so'z IJRO)
